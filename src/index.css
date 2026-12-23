@@ -1,0 +1,77 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-forest: #064E3B;
+  --color-brand-forest-hover: #047857;
+  --color-brand-bg: #07110F;
+  --color-brand-surface: #101C18;
+  --color-brand-surface-elevated: #14241F;
+  --color-brand-border: #1D3029;
+  --color-brand-border-strong: #2A433A;
+  --color-brand-emerald: #34D399;
+  --color-brand-grey: #A7B5AF;
+  --color-brand-grey-muted: #7C8E86;
+
+  --font-display: "Montserrat", ui-sans-serif, system-ui, sans-serif;
+  --font-body: "Inter", ui-sans-serif, system-ui, sans-serif;
+}
+
+@layer base {
+  html {
+    background-color: #07110F;
+    color: #FFFFFF;
+    font-family: var(--font-body);
+    color-scheme: dark;
+    overflow-x: clip;
+  }
+
+  body {
+    background-color: #07110F;
+    color: #FFFFFF;
+    font-family: var(--font-body);
+    letter-spacing: 0.008em;
+    overflow-x: clip;
+    min-height: 100vh;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  *:focus-visible {
+    outline: 2px solid #34D399;
+    outline-offset: 2px;
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-body {
+  font-family: var(--font-body);
+}
+
+.hero-grid-bg {
+  background-image:
+    linear-gradient(to right, rgba(52, 211, 153, 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(52, 211, 153, 0.045) 1px, transparent 1px);
+  background-size: 56px 56px;
+}
+
+.surface-grid-subtle {
+  background-image:
+    linear-gradient(to right, rgba(167, 181, 175, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(167, 181, 175, 0.04) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

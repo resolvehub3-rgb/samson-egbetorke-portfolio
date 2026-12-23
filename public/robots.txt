@@ -1,0 +1,7 @@
+# Robots configuration for Samson Egbetorke personal portfolio
+# Update the Sitemap URL once the final production domain is confirmed.
+User-agent: *
+Allow: /
+Disallow: /api/
+
+Sitemap: https://samson-egbetorke.vercel.app/sitemap.xml
