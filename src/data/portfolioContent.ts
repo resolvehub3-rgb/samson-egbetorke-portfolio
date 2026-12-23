@@ -72,19 +72,19 @@ export const educationItems: EducationItem[] = [
     institution: 'Abor Senior High School',
     program: 'Visual Arts Programme',
     focusAreas: ['Visual Arts', 'Graphic Design', 'Elective ICT'],
-    statusNote: 'Attendance dates not published until verified.',
+    statusNote: '2013 - 2016.',
   },
   {
     institution: 'IPMC Training College',
     program: 'Professional IT Training / Diploma',
     focusAreas: ['Information Technology Foundations', 'Practical Computing'],
-    statusNote: 'Exact qualification title to be supplied and verified before final publication.',
+    statusNote: '2020 - 2021.',
   },
   {
     institution: 'Accra Institute of Technology',
     program: 'Bachelor of Science in Computer Science',
     focusAreas: ['Computer Science', 'Software Engineering Foundations'],
-    statusNote: 'Currently pursuing — subject to confirmation before final publication.',
+    statusNote: '2021 - 2025',
   },
 ];
 
